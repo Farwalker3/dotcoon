@@ -7,10 +7,18 @@ body {
 	/* font-family: Aquire; /* use font */
 }
 
+h1 {
+	color: #2aa198;
+	padding: 12px 0;
+	margin: 24px;
+}
+
 .artists {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
 	gap: 12px;
+	padding: 12px 0;
+	margin: 24px;
 }
 
 .artist {
