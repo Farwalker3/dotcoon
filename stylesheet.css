@@ -7,6 +7,11 @@ body {
 	/* font-family: Aquire; /* use font */
 }
 
+h1 {
+	color: #2aa198;
+	padding: 12px 0;
+}
+
 details {
 	margin: 24px;
 	padding: 12px;
