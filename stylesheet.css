@@ -9,16 +9,16 @@ body {
 
 h1 {
 	color: #2aa198;
-	padding: 12px 0;
-	margin: 24px;
+	padding: 16px 0;
+	margin: 32px;
 }
 
 .artists {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
 	gap: 12px;
-	padding: 12px 0;
-	margin: 24px;
+	padding: 16px 0;
+	margin: 32px;
 }
 
 .artist {
@@ -29,6 +29,7 @@ h1 {
 	text-decoration: none;
 	border-radius: 6px;
 	transition: 0.2s ease;
+	cursor: pointer;
 }
 
 .artist:hover {
