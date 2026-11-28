@@ -1,3 +1,12 @@
+@font-face {
+	font-family: Aquire; /* set name */
+	src: url(Aquire-BW0ox.otf); /* url of the font */
+}
+
+body {
+	/* font-family: Aquire; /* use font */
+}
+
 details {
 	margin: 24px;
 	padding: 12px;
