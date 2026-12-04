@@ -13,6 +13,12 @@ h1 {
 	margin: 24px;
 }
 
+p {
+	color: #2aa198;
+	padding: 12px;
+	margin: 24px;
+}
+
 .artists {
 	display: grid;
 	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
